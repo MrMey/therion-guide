@@ -1,0 +1,17 @@
+encoding  utf-8
+##XTHERION## xth_me_area_adjust 0 0 256 256
+##XTHERION## xth_me_area_zoom_to 100
+
+survey survey_serge -title "Abisso Serge"
+  centerline
+    date 2025.08.16
+    team "Romain Meynard"
+    # team "Autre Equipier"
+
+    units length meters
+    units compass clino degrees
+    data normal from to length compass clino
+    # Remplacez la ligne ci-dessous par vos visées topo :
+    s0-0 s0-1 7.30 189.1 19.9
+  endcenterline
+endsurvey

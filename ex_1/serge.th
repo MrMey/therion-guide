@@ -1,0 +1,36 @@
+encoding  utf-8
+survey Serge
+  # Import des fichiers avec les minutes topo du réseau
+  input serge-topo.th
+
+  # Ajout des scraps du plan
+  input serge_plan.th2
+
+  # Ajout des scraps de la coupe développée
+  input serge_cd.th2
+
+  centerline
+    author 2024.10.11 "Romain Meynard/."
+    equate entree   s0-0@survey_serge
+  endcenterline
+
+  # Définition de la map en plan pour le réseau
+  map plan_exemple_plan -projection plan
+    plan_exemple
+  endmap
+
+  map Serge_plan -projection plan
+    title "Abisso Serge - plan"
+    plan_exemple_plan
+  endmap
+
+  # Définition de la map en coupe développée pour le réseau
+  map couple_exemple_cdev -projection extended
+    couple_exemple
+  endmap
+
+  map Serge_cdev -projection extended
+    title "Abisso Serge - coupe développée"
+    couple_exemple_cdev
+  endmap
+endsurvey

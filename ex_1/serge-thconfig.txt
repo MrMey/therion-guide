@@ -1,0 +1,74 @@
+encoding  utf-8
+#cs  EPSG:27573
+# NTF (Paris) / Lambert zone III <27573>
+# Station de départ de référence : s0-0 (visées dans serge-topo.th)
+source serge.th
+
+layout plan500
+  doc-title "Abisso Serge - plan"
+  map-comment "Escalade du P45"
+  map-header 5 180 w
+  scale 1 500
+  grid-size 100 100 100 m
+  grid top
+  legend on
+  #origin 0 20 15 m
+  symbol-set UIS
+  #color map-bg 85
+  transparency on
+  opacity 70
+  language fr
+  #debug on
+  statistics topo-length off
+  statistics explo-length off
+  statistics topo all
+  statistics explo all
+  symbol-show point entrance
+  symbol-show point label
+  symbol-show area water
+  symbol-hide line survey
+  #symbol-hide point station
+  symbol-show point station:fixed
+  #symbol-hide point label
+  symbol-hide point fixed-ladder
+  symbol-hide point rope
+endlayout
+
+layout cdev500
+  copy plan500
+  doc-title "Abisso Serge - coupe"
+  scale 1 500
+  grid top
+  symbol-set UIS
+  map-header 5 90 w
+  language fr
+  legend on
+  statistics topo-length off
+  statistics explo-length off
+  statistics topo all
+  statistics explo all
+  #debug on
+  symbol-hide line survey
+  #symbol-hide point station
+  symbol-show point station:fixed
+  symbol-hide point anchor
+  symbol-hide line handrail
+endlayout
+
+layout simple-xvi
+  # debug on
+  scale 1 100
+  symbol-set UIS
+  language fr
+endlayout
+
+# Export du squelette pour faire le dessin
+export map -o topos/serge_plan.xvi -layout simple-xvi
+export map -o topos/serge_coupe.xvi -proj extended -layout simple-xvi
+
+select Serge_plan@Serge
+select Serge_cdev@Serge
+
+# Export des PDF finaux - décommenter pour générer les pdfs
+export map -proj plan -o topos/serge_plan_500.pdf -layout plan500
+export map -proj extended -o topos/serge_cdev_500.pdf -layout cdev500

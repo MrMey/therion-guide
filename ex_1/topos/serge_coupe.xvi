@@ -1,0 +1,9 @@
+set XVIgrids {1.0 m}
+set XVIstations {
+  {      135.12       -48.91 s0-0@survey_serge.Serge}
+  {     -135.12        48.91 s0-1@survey_serge.Serge}
+}
+set XVIshots {
+  {      135.12       -48.91      -135.12        48.91}
+}
+set XVIgrid  {-174.49 -108.568 39.3701 0.0 0.0 39.3701 9 5}

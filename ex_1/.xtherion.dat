@@ -1,0 +1,17 @@
+set xth(ctrl,cp,datlist) {}
+xth_cp_data_tree_insert 1 {} 0   "" "" "length: 79.56m (surface 0.00m, duplicated 0.00m)\nvertical range: 38.52m (from s1-9@survey_serge.Serge at 38.52m to s1-0@survey_serge.Serge at 0.00m)\nnorth-south range: 31.85m (from s1-13@survey_serge.Serge at 17.43m to s1-8@survey_serge.Serge at -14.42m)\neast-west range: 17.52m (from s1-12@survey_serge.Serge at 3.05m to s1-9@survey_serge.Serge at -14.47m)\nnumber of shots: 50\nnumber of stations: 52"
+xth_cp_data_tree_insert 23 1 1 Serge Serge "" "" "length: 79.56m (surface 0.00m, duplicated 0.00m)\nvertical range: 38.52m (from s1-9@survey_serge.Serge at 38.52m to s1-0@survey_serge.Serge at 0.00m)\nnorth-south range: 31.85m (from s1-13@survey_serge.Serge at 17.43m to s1-8@survey_serge.Serge at -14.42m)\neast-west range: 17.52m (from s1-12@survey_serge.Serge at 3.05m to s1-9@survey_serge.Serge at -14.47m)\nnumber of shots: 50\nnumber of stations: 52"
+xth_cp_data_tree_insert 25 23 2 survey_serge survey_serge.Serge "Abisso Serge" "Abisso Serge" "length: 79.56m (surface 0.00m, duplicated 0.00m)\nvertical range: 38.52m (from s1-9@survey_serge.Serge at 38.52m to s1-0@survey_serge.Serge at 0.00m)\nnorth-south range: 31.85m (from s1-13@survey_serge.Serge at 17.43m to s1-8@survey_serge.Serge at -14.42m)\neast-west range: 17.52m (from s1-12@survey_serge.Serge at 3.05m to s1-9@survey_serge.Serge at -14.47m)\nnumber of shots: 50\nnumber of stations: 51"
+xth_cp_data_tree_create
+set xth(ctrl,cp,maplist) {}
+xth_cp_map_tree_insert projection 0 p1 {} 0 plan {} {} {}
+xth_cp_map_tree_insert projection 0 p2 {} 0 extended {} {} {}
+xth_cp_map_tree_insert map 0 92X1 p1 1 Serge_plan Serge_plan@Serge "Abisso Serge - plan" "Abisso Serge - plan"
+xth_cp_map_tree_insert map 1 91X1 92X1 2 Escalade_plan Escalade_plan@Serge "" ""
+xth_cp_map_tree_insert map 0 94X1 p2 1 Serge_cdev Serge_cdev@Serge "Abisso Serge - coupe développée" "Abisso Serge - coupe developpee"
+xth_cp_map_tree_insert map 1 93X1 94X1 2 Escalade_cdev Escalade_cdev@Serge "" ""
+xth_cp_map_tree_create
+xth_cp_comp_stat 80 2
+set xth(th_exit_state) 2
+set xth(th_exit_number) 1797791600
+

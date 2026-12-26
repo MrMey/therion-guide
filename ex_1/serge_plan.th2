@@ -1,0 +1,28 @@
+encoding  utf-8
+##XTHERION## xth_me_area_adjust -128.0 -128.0 206.74020000000002 442.9608
+##XTHERION## xth_me_area_zoom_to 100
+##XTHERION## xth_me_image_insert {123.85 1 1.0} {571.171 s0-0@survey_serge.Serge} topos/serge_plan.xvi 0 {}
+
+
+
+scrap plan_exemple -projection plan -scale [-718.0 -1153.0 685.0 -1153.0 0.0 0.0 35.636199999999995 0.0 m]
+
+point 82.1104 306.21 station -name s0-0@survey_serge
+
+line wall
+  19.0 411.0
+  -35.0 342.0
+  -48.0 214.0
+  -73.0 40.0
+  -73.0 40.0 -57.0 -41.0 -53.0 -41.0
+  -49.0 -41.0 56.0 -76.0 56.0 -76.0
+  smooth off
+  153.0 60.0
+  133.0 143.0
+  173.0 312.0
+  154.0 393.0
+endline
+
+point 39.370400000000004 39.370000000000005 station -name s0-1@survey_serge
+
+endscrap
